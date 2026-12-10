@@ -1,19 +1,24 @@
 **Flight Progress – EdgeTX Flight Logging And Tracking System**
 
+**V3 COMING SOON**
+
 **Overview:**
 
-Flight Progress is a lightweight EdgeTX toolset that automatically records flight activity for each model and saves it to a simple text log file on the transmitter’s SD card.
-It tracks when your motor (and optional arm switch) becomes active, logs the flight duration, and stores useful session data such as date, start time, end time, flight duration, maneuver being practiced, model maintenance and crash events. The goal is to give pilots an easy way to review flying time, practice progress, historical totals, and incidents without needing any external software.
-Each model automatically maintains its own log file, making it ideal for tracking multiple aircraft independently.
-In addition to live flight logging, the system also supports manual entry of historical flight data so you can backfill previous months or seasons and keep a complete yearly record in one place.
-The system is designed to be fast, safe, and reliable on the radio by using simple append-only logging, minimal memory usage, and avoiding any file parsing or heavy processing.
-All logging and configuration happens directly on the transmitter — no PC or external tools required.
+Flight Progress started as a lightweight EdgeTX flight logging tool, automatically recording flight activity for each model directly to the transmitter's SD card. Over time, it has evolved through several major releases into a comprehensive RC flight management system.
+
+What began as automatic flight logging has grown to include detailed flight history, manoeuvre practice tracking, crash and maintenance logging, budget management, and extensive statistics for analysing and comparing models.
+
+With each release, the system has become more powerful and flexible. V2 introduced dedicated per-model configuration, expanded logging features and separate widget dashboards. V2.1 built on these improvements, adding further functionality and refinements.
+
+V3 takes the next big step: the separate statistics widget dashboards have been integrated into the Flight Progress application itself. With centralised preferences, improved navigation and dedicated sections for flying statistics, manoeuvre practice, crashes, maintenance and budget tracking, everything is now accessible from one place – with less setup and less hassle.
+
+Flight Progress continues to run entirely on the transmitter, with each model maintaining its own log files and all logging, configuration and data management handled directly on the radio.
 
 -----------------------------------------------------------------------------------------------------
 
 <img width="1194" height="678" alt="image" src="https://github.com/user-attachments/assets/7359cec1-1cc5-4a6a-bf91-bf9b35b1bdd1" />
 
-**V2.1 Update - Release Date 24/09/2026**
+**V2.1 Update - Release Date 24/09/2026 - Built & Tested on TX16S MK2**
 
 **What's New in V2.1**
 
@@ -72,7 +77,9 @@ V2.1 adds two calendar dashboards to the fltprgW2 widget, giving pilots a visual
 
 <img width="1138" height="645" alt="image" src="https://github.com/user-attachments/assets/da82f000-1316-4749-9526-7281e292d02e" />
 
-**V2 Update - Release Date 23/06/2026**
+**V2 Update - Release Date 23/06/2026 - DISCONTINUED**
+
+**V2.1 builds upon V2 with additional improvements and bug fixes. Please use V2.1 instead if your using TX16S MK2.**
 
 Flight Progress V2 introduces major improvements, new features, and a much more flexible system architecture.
 
@@ -169,7 +176,9 @@ V2 includes major changes and improvements. It is strongly recommended that all 
 
 -----------------------------------------------------------------------------------------------------
 
-**Original Flight Progress Overview**
+**Original Flight Progress Overview - DISCONTINUED** 
+
+**Please use V2.1 instead or TX16S MK2 or V3 for TX16S MK3**
 
 **Features:**
 - Automatic flight detection
